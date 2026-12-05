@@ -152,6 +152,10 @@ CI runs the unit tests and the installer tests, and lints the installer. The end
 - A collapsed group hides its tabs with CSS. Dragging other tabs right next to a collapsed group can insert them between the hidden tabs. When in doubt, expand the group before dragging.
 - The parent is detected only at the moment a tab opens. The mod will not group tabs that were opened before it was installed.
 
+## Ardia
+
+For the Ardia browser, see [Ardia Link Groups](https://github.com/robertgontarski/ardia-link-groups). Ardia groups tabs opened from links itself once its setting `cmdClickCreatesTabGroup` is on; that repository's installer turns it on and adds a small hook for what Ardia leaves out: a Peek kept as a tab joins its source's group, and every link group gets its own colour.
+
 ## License
 
 [MPL-2.0](LICENSE). The bundled fx-autoconfig loader in `vendor/fx-autoconfig` is MPL-2.0 as well and ships with its own license file.
